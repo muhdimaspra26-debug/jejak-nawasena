@@ -1,0 +1,30 @@
+{
+  "name": "jejak-nawasena",
+  "version": "0.1.0",
+  "description": "Offline Isometric Pixel Art RPG — Jejak Nawasena",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhdimaspra26-debug/jejak-nawasena.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/muhdimaspra26-debug/jejak-nawasena/issues"
+  },
+  "homepage": "https://github.com/muhdimaspra26-debug/jejak-nawasena#readme",
+  "dependencies": {
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "private": "true"
+}
